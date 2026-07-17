@@ -45,9 +45,6 @@ Install:
 pip install -r requirements.txt
 ```
 
-Install the CUDA `torch` build matching your GPU's driver (see
-<https://pytorch.org/get-started/locally/>) if the default wheel doesn't match.
-
 ---
 
 ## Quick start
@@ -90,8 +87,10 @@ The three helper channels (hr, rr, bp) show 13 points (history + the 3 future
 timesteps); the target channel (spo2 here) shows only its 10 history points —
 the 3 withheld values are what the model must generate.
 
----
 
+
+
+---
 ## Running stages individually
 
 ### 1. Fetch + clean
