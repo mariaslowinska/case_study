@@ -1,0 +1,10 @@
+# Core pipeline dependencies (VitalDB forecasting case study).
+# Install with: pip install -r requirements.txt
+vitaldb
+pandas
+numpy
+pyarrow           
+transformers
+peft
+accelerate
+torch           
